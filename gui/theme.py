@@ -97,28 +97,28 @@ _OS = platform.system()  # "Windows" | "Darwin" | "Linux"
 
 
 class C:
-    # ── ULTRON palette: near-black graphite, gunmetal, crimson ────────────────
-    BG        = "#060405"
-    PANEL     = "#0e0a0b"
-    PANEL2    = "#130d0f"
-    BORDER    = "#33141a"
-    BORDER_B  = "#7a1f2a"
-    BORDER_A  = "#531920"
-    PRI       = "#ff2638"   # crimson
-    PRI_DIM   = "#a31526"
-    PRI_GHO   = "#2a0b10"
-    ACC       = "#ff6a3d"   # speaking: hot ember
-    ACC2      = "#ffb347"   # thinking: amber
-    GREEN     = "#3fe08f"   # "on" / listening
-    GREEN_D   = "#1f9a5c"
-    RED       = "#ff4d5e"
-    MUTED_C   = "#9aa0ab"   # muted: dead steel
-    TEXT      = "#d6d9de"
-    TEXT_DIM  = "#7b7f88"
-    TEXT_MED  = "#a4a8b1"
-    WHITE     = "#f2f2f4"
-    DARK      = "#0a0707"
-    BAR_BG    = "#1a1012"
+    # ── ULTRON DevSecOps palette: graphite, electric cyan, signal green ───────
+    BG        = "#070b10"
+    PANEL     = "#0b121a"
+    PANEL2    = "#101b26"
+    BORDER    = "#1b3442"
+    BORDER_B  = "#286176"
+    BORDER_A  = "#214657"
+    PRI       = "#28d7ff"   # primary: engineering cyan
+    PRI_DIM   = "#1286a8"
+    PRI_GHO   = "#08232d"
+    ACC       = "#7c83ff"   # assistant activity: indigo
+    ACC2      = "#f0b44c"   # analysis / attention: amber
+    GREEN     = "#42e6a4"   # healthy / listening / secure
+    GREEN_D   = "#218a68"
+    RED       = "#ff5268"   # critical alerts only
+    MUTED_C   = "#8795a3"
+    TEXT      = "#d9e4ec"
+    TEXT_DIM  = "#718392"
+    TEXT_MED  = "#a6b7c5"
+    WHITE     = "#f3f8fc"
+    DARK      = "#080e14"
+    BAR_BG    = "#111e29"
     # Metals — painted only (the avatar, plates). Not hue-linked: gunmetal stays
     # gunmetal whatever accent colour the user picks.
     STEEL_D   = "#121317"
